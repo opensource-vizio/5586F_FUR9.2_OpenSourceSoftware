@@ -3,9 +3,9 @@
 ## Identifiers
 |Item|Value
 |---|---
-|Chipset|5583
-|Release|FUR7.2
-|FW Versions|3.720.X.Y
+|Chipset|5586F
+|Release|FUR9.2
+|FW Versions|862.920.X.Y
 |Download Link|https://d2mi77xcznxniv.cloudfront.net/index.html?file=5586F_FUR9.2.tar.gz
 
 ## Environment
